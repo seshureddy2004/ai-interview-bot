@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview - InterviewMaster AI</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="interview-header">
+        <button class="back-btn" onclick="window.location.href='/explore'">← Back</button>
+        <h1>Interview Session</h1>
+        <div class="timer" id="timer">00:00</div>
+    </div>
+
+    <div class="interview-container">
+        <div class="video-section">
+            <video id="videoFeed" autoplay muted playsinline></video>
+            <div class="video-overlay">
+                <div class="recording-indicator" id="recordingIndicator" style="display: none;">
+                    🔴 RECORDING
+                </div>
+                <div class="connection-status">
+                    <span class="status-dot"></span>
+                    <span>Ready</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="control-panel">
+            <div class="status-panel">
+                <h3>Session Status</h3>
+                <div class="status-row">
+                    <span>Recording:</span>
+                    <span id="recordingStatus" class="badge badge-ready">Ready</span>
+                </div>
+                <div class="status-row">
+                    <span>Detection:</span>
+                    <span id="detectionStatus" class="badge badge-waiting">Waiting</span>
+                </div>
+                <div class="status-row">
+                    <span>Camera:</span>
+                    <span id="cameraStatus" class="badge badge-ready">Connected</span>
+                </div>
+            </div>
+
+            <div class="control-buttons">
+                <button class="btn btn-primary" id="startBtn" onclick="startRecording()">
+                    🎬 Start Recording
+                </button>
+                <button class="btn btn-danger" id="stopBtn" onclick="stopRecording()" disabled>
+                    ⏹ Stop Recording
+                </button>
+            </div>
+
+            <div class="progress-section">
+                <h4>Processing Status</h4>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <p id="progressText">Ready to start</p>
+            </div>
+
+            <div class="tips-section">
+                <h4>💡 Pro Tips</h4>
+                <ul>
+                    <li>👁️ Maintain eye contact with camera</li>
+                    <li>🖐️ Use natural hand gestures</li>
+                    <li>🧍 Sit upright and relaxed</li>
+                    <li>🎤 Speak clearly and confidently</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="resultsModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">×</button>
+            <div id="resultsContainer"></div>
+        </div>
+    </div>
+
+    <script src="/static/js/interview.js"></script>
+</body>
+</html>

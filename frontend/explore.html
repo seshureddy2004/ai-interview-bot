@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - InterviewMaster AI</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="logo-icon">🎯</span>
+                <h1>InterviewMaster AI</h1>
+            </div>
+            <button class="back-btn" onclick="window.location.href='/'">← Back</button>
+        </div>
+    </nav>
+
+    <div class="explore-container">
+        <div class="explore-header">
+            <h1 class="explore-title">Choose Your Interview Mode</h1>
+            <p class="explore-subtitle">Select the service that best fits your needs</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">📹</div>
+                <div class="service-header">
+                    <h3>Live Interview Session</h3>
+                </div>
+                <p class="service-description">Practice your interview skills with real-time gesture analysis and instant feedback</p>
+                <ul class="service-features">
+                    <li><span class="feature-check">✓</span> HD Video Recording</li>
+                    <li><span class="feature-check">✓</span> Crystal Clear Audio</li>
+                    <li><span class="feature-check">✓</span> Real-time Pose Detection</li>
+                    <li><span class="feature-check">✓</span> Hand Gesture Analysis</li>
+                    <li><span class="feature-check">✓</span> Eye Contact Tracking</li>
+                    <li><span class="feature-check">✓</span> Instant AI Feedback</li>
+                </ul>
+                <button class="service-btn start-btn" onclick="window.location.href='/interview'">
+                    <span>🎬</span>
+                    <span>Start Interview</span>
+                </button>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🤖</div>
+                <div class="service-header">
+                    <h3>Analyze Video</h3>
+                </div>
+                <p class="service-description">Upload a previous interview or practice video for comprehensive AI analysis and detailed insights</p>
+                <ul class="service-features">
+                    <li><span class="feature-check">✓</span> Advanced Performance Scoring</li>
+                    <li><span class="feature-check">✓</span> Gesture Pattern Analysis</li>
+                    <li><span class="feature-check">✓</span> Confidence Assessment</li>
+                    <li><span class="feature-check">✓</span> Detailed Feedback Report</li>
+                    <li><span class="feature-check">✓</span> Actionable Improvements</li>
+                    <li><span class="feature-check">✓</span> Download Results</li>
+                </ul>
+                <button class="service-btn upload-btn" onclick="document.getElementById('videoInput').click()">
+                    <span>📤</span>
+                    <span>Upload Video</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="stats-section">
+            <div class="stat-card">
+                <h4>10K+</h4>
+                <p>Users Trained</p>
+            </div>
+            <div class="stat-card">
+                <h4>98%</h4>
+                <p>Success Rate</p>
+            </div>
+            <div class="stat-card">
+                <h4>50ms</h4>
+                <p>Avg Response Time</p>
+            </div>
+        </div>
+    </div>
+
+    <input type="file" id="videoInput" style="display:none" accept="video/*">
+
+    <script src="/static/js/explore.js"></script>
+</body>
+</html>
